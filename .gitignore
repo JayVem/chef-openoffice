@@ -1,3 +1,5 @@
 Gemfile.lock
 tmp/
 /.project
+config.bat
+node_modules
